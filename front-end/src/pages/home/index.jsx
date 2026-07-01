@@ -12,7 +12,7 @@ function Home() {
     const user = localStorage.getItem("user");
     const token = localStorage.getItem("token");
 
-    fetch("http://localhost:3000/me", {
+    fetch("https://uphere.onrender.com/me", {
       headers: {
         Authorization: `Bearer ${localStorage.getItem("token")}`,
       },
@@ -41,7 +41,7 @@ function Home() {
 
   const fetchFiles = async () => {
     try {
-      const res = await fetch("http://localhost:3000/files", {
+      const res = await fetch("https://uphere.onrender.com/files", {
         headers: {
           Authorization: `Bearer ${localStorage.getItem("token")}`
         },
@@ -61,7 +61,7 @@ function Home() {
     
     const formData = new FormData(e.currentTarget);
     try {
-      const res = await fetch('http://localhost:3000/upload', {
+      const res = await fetch('https://uphere.onrender.com/upload', {
         method: 'POST',
         headers: {
           Authorization: `Bearer ${localStorage.getItem("token")}`
@@ -89,7 +89,7 @@ function Home() {
     );
     if (!confirmDelete) return;
     
-    const res = await fetch(`http://localhost:3000/delete-file/${id}`, {
+    const res = await fetch(`https://uphere.onrender.com/delete-file/${id}`, {
       method: 'DELETE',
       headers: {
         Authorization: `Bearer ${localStorage.getItem("token")}`
@@ -116,7 +116,7 @@ function Home() {
     );
     if (!confirmDelete) return;
 
-    fetch(`http://localhost:3000/delete-account`, {
+    fetch(`https://uphere.onrender.com/delete-account`, {
       method: "DELETE",
       headers: {
         Authorization: `Bearer ${localStorage.getItem("token")}`,

@@ -32,7 +32,7 @@ function Register() {
       password: passwordRef.current.value
     };
 
-    const res = await fetch('http://localhost:3000/registrar', {
+    const res = await fetch('https://uphere.onrender.com/registrar', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
