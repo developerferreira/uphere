@@ -11,6 +11,7 @@ import { createClient } from "@supabase/supabase-js";
 
 console.log("arquivo server.js carregado com sucesso.");
 dotenv.config();
+console.log(process.env.URI)
 
 const app = express();
 app.use(express.json());
@@ -29,7 +30,7 @@ const PORT = process.env.PORT || 3000;
 async function startServer() {
     try {
         console.log("startando servidor.")
-        await mongoose.connect(process.env.URI, { autoIndex: true });
+        await mongoose.connect(process.env.URI);
         console.log("Conectado ao MongoDB com sucesso.");
 
         app.listen(PORT, () => {
