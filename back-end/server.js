@@ -9,6 +9,7 @@ import dotenv from "dotenv";
 import multer from "multer";
 import { createClient } from "@supabase/supabase-js";
 
+console.log("arquivo server.js carregado com sucesso.");
 dotenv.config();
 
 const app = express();
@@ -27,6 +28,7 @@ const PORT = process.env.PORT || 3000;
 
 async function startServer() {
     try {
+        console.log("startando servidor.")
         await mongoose.connect(process.env.URI, { autoIndex: true });
         console.log("Conectado ao MongoDB com sucesso.");
 
