@@ -55,7 +55,7 @@ function Login() {
       <GlobalStyle />
       <styled.HeaderContainer>
         <styled.HeaderDiv>
-          <styled.Title>UserAuth</styled.Title>
+          <styled.Title>Uphere</styled.Title>
           {/* <ul>
                 <li><LinkElement href="#">Sobre</LinkElement></li>
               </ul> */}

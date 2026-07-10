@@ -56,7 +56,7 @@ function Register() {
       <GlobalStyle />
       <styled.HeaderContainer>
         <styled.HeaderDiv>
-          <styled.Title>UserAuth</styled.Title>
+          <styled.Title>Uphere</styled.Title>
           {/* <ul>
                 <li><Link href="#">Sobre</Link></li>
               </ul> */}
